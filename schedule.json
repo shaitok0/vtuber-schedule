@@ -1,12 +1,30 @@
 [
   {
+    "name": "宇佐美リト",
+    "title": "【雑談】今週笑い疲れたからまったりいきましょう【宇佐美リト/にじさんじ】",
+    "videoId": "G-MAc5XsOzo",
+    "url": "https://www.youtube.com/watch?v=G-MAc5XsOzo",
+    "thumbnail": "https://i.ytimg.com/vi/G-MAc5XsOzo/hqdefault.jpg?v=6b0c1679",
+    "scheduledAt": "2026-11-29T12:31:21Z",
+    "status": "live"
+  },
+  {
+    "name": "赤城ウェン",
+    "title": "【スプラ3】にじスミナガ祭り with スミナガの皆さん【にじさんじ / 赤城ウェン】",
+    "videoId": "OTG-bf36djA",
+    "url": "https://www.youtube.com/watch?v=OTG-bf36djA",
+    "thumbnail": "https://i.ytimg.com/vi/OTG-bf36djA/hqdefault.jpg",
+    "scheduledAt": "2026-11-29T11:00:49Z",
+    "status": "past"
+  },
+  {
     "name": "緋八マナ",
     "title": "【朝活雑談】マジ短縮になっちまった日【にじさんじ/緋八マナ】",
     "videoId": "XrenXldCIUo",
     "url": "https://www.youtube.com/watch?v=XrenXldCIUo",
     "thumbnail": "https://i.ytimg.com/vi/XrenXldCIUo/hqdefault.jpg",
-    "scheduledAt": "2026-11-28T22:00:00Z",
-    "status": "upcoming"
+    "scheduledAt": "2026-11-28T22:00:44Z",
+    "status": "past"
   },
   {
     "name": "緋八マナ",
