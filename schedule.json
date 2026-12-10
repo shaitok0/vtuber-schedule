@@ -1,12 +1,30 @@
 [
   {
+    "name": "緋八マナ",
+    "title": "【雑談】お昼ですよって言ってんの【にじさんじ/緋八マナ】",
+    "videoId": "WclHK4dHGYg",
+    "url": "https://www.youtube.com/watch?v=WclHK4dHGYg",
+    "thumbnail": "https://i.ytimg.com/vi/WclHK4dHGYg/hqdefault.jpg?v=6b1a0302",
+    "scheduledAt": "2026-12-10T03:08:48Z",
+    "status": "live"
+  },
+  {
+    "name": "佐伯イッテツ",
+    "title": "【Capcom Fighting Collection】ゆる★セイ【にじさんじ／佐伯イッテツ】",
+    "videoId": "um-N2m62J3g",
+    "url": "https://www.youtube.com/watch?v=um-N2m62J3g",
+    "thumbnail": "https://i.ytimg.com/vi/um-N2m62J3g/hqdefault.jpg",
+    "scheduledAt": "2026-12-09T14:27:43Z",
+    "status": "past"
+  },
+  {
     "name": "赤城ウェン",
     "title": "【VALORANT】顔合わせ2！#にじクアドラ with サムネの皆【にじさんじ / 赤城ウェン】",
     "videoId": "x6f9HZVdR94",
     "url": "https://www.youtube.com/watch?v=x6f9HZVdR94",
-    "thumbnail": "https://i.ytimg.com/vi/x6f9HZVdR94/hqdefault.jpg?v=6b194dfa",
+    "thumbnail": "https://i.ytimg.com/vi/x6f9HZVdR94/hqdefault.jpg",
     "scheduledAt": "2026-12-09T12:48:49Z",
-    "status": "live"
+    "status": "past"
   },
   {
     "name": "赤城ウェン",
