@@ -9,6 +9,15 @@
     "status": "upcoming"
   },
   {
+    "name": "佐伯イッテツ",
+    "title": "【#白銀の城  】謎のにおいがプンプンするぜ！【にじさんじ／佐伯イッテツ】",
+    "videoId": "dZOInZ12sIQ",
+    "url": "https://www.youtube.com/watch?v=dZOInZ12sIQ",
+    "thumbnail": "https://i.ytimg.com/vi/dZOInZ12sIQ/hqdefault.jpg?v=6b18f8bd",
+    "scheduledAt": "2026-12-16T13:00:00Z",
+    "status": "upcoming"
+  },
+  {
     "name": "緋八マナ",
     "title": "【ポケコロツイン】「spira ft.うごんば」を紹介するよ！！【にじさんじ/緋八マナ】",
     "videoId": "qvn9Os_8qhs",
@@ -18,13 +27,22 @@
     "status": "upcoming"
   },
   {
+    "name": "宇佐美リト",
+    "title": "【VCR STORY】お初！深夜に散歩させて頂く【宇佐美リト/にじさんじ】",
+    "videoId": "2zh0YB-mKLE",
+    "url": "https://www.youtube.com/watch?v=2zh0YB-mKLE",
+    "thumbnail": "https://i.ytimg.com/vi/2zh0YB-mKLE/hqdefault.jpg",
+    "scheduledAt": "2026-12-15T15:31:18Z",
+    "status": "past"
+  },
+  {
     "name": "緋八マナ",
     "title": "【喋る】しゃべるから来て【にじさんじ/緋八マナ】",
     "videoId": "4vkKz0uL2b0",
     "url": "https://www.youtube.com/watch?v=4vkKz0uL2b0",
-    "thumbnail": "https://i.ytimg.com/vi/4vkKz0uL2b0/hqdefault.jpg?v=6b212991",
+    "thumbnail": "https://i.ytimg.com/vi/4vkKz0uL2b0/hqdefault.jpg",
     "scheduledAt": "2026-12-15T13:01:04Z",
-    "status": "live"
+    "status": "past"
   },
   {
     "name": "赤城ウェン",
