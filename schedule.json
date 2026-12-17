@@ -1,12 +1,30 @@
 [
   {
+    "name": "赤城ウェン",
+    "title": "【VCR STORY】お散歩界隈３日目！【にじさんじ / 赤城ウェン】",
+    "videoId": "5SCKsEb9T7Y",
+    "url": "https://www.youtube.com/watch?v=5SCKsEb9T7Y",
+    "thumbnail": "https://i.ytimg.com/vi/5SCKsEb9T7Y/hqdefault.jpg?v=6b23df6c",
+    "scheduledAt": "2026-12-17T13:26:20Z",
+    "status": "live"
+  },
+  {
     "name": "宇佐美リト",
     "title": "【#にじユーフィット】USAMIサンタが健康をお届け！？【宇佐美リト/にじさんじ】",
     "videoId": "xktLuBN3nxM",
     "url": "https://www.youtube.com/watch?v=xktLuBN3nxM",
-    "thumbnail": "https://i.ytimg.com/vi/xktLuBN3nxM/hqdefault.jpg?v=6b1be71d",
+    "thumbnail": "https://i.ytimg.com/vi/xktLuBN3nxM/hqdefault.jpg",
     "scheduledAt": "2026-12-17T12:00:00Z",
     "status": "upcoming"
+  },
+  {
+    "name": "佐伯イッテツ",
+    "title": "【DELTARUNE　#02後半】館の地下にﾅﾆｶを　探しに行きmass!【にじさんじ／佐伯イッテツ】",
+    "videoId": "P-WSE_ZEsbw",
+    "url": "https://www.youtube.com/watch?v=P-WSE_ZEsbw",
+    "thumbnail": "https://i.ytimg.com/vi/P-WSE_ZEsbw/hqdefault.jpg",
+    "scheduledAt": "2026-12-17T09:59:13Z",
+    "status": "past"
   },
   {
     "name": "佐伯イッテツ",
