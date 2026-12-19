@@ -1,5 +1,41 @@
 [
   {
+    "name": "緋八マナ",
+    "title": "【朝活雑談】大会前のウォーミング雑談【にじさんじ/緋八マナ】",
+    "videoId": "smp72NYFX4c",
+    "url": "https://www.youtube.com/watch?v=smp72NYFX4c",
+    "thumbnail": "https://i.ytimg.com/vi/smp72NYFX4c/hqdefault.jpg?v=6b268641",
+    "scheduledAt": "2026-12-19T22:00:00Z",
+    "status": "upcoming"
+  },
+  {
+    "name": "赤城ウェン",
+    "title": "【VCR STORY】お散歩界隈４日目！【にじさんじ / 赤城ウェン】",
+    "videoId": "H1MpLy8sme8",
+    "url": "https://www.youtube.com/watch?v=H1MpLy8sme8",
+    "thumbnail": "https://i.ytimg.com/vi/H1MpLy8sme8/hqdefault.jpg?v=6b266878",
+    "scheduledAt": "2026-12-19T11:52:50Z",
+    "status": "live"
+  },
+  {
+    "name": "宇佐美リト",
+    "title": "【VCR STORY】今のところ筋トレして歩いてるだけの大男【宇佐美リト/にじさんじ】",
+    "videoId": "8AroK4ke5Q4",
+    "url": "https://www.youtube.com/watch?v=8AroK4ke5Q4",
+    "thumbnail": "https://i.ytimg.com/vi/8AroK4ke5Q4/hqdefault.jpg?v=6b265fbc",
+    "scheduledAt": "2026-12-19T11:30:33Z",
+    "status": "live"
+  },
+  {
+    "name": "緋八マナ",
+    "title": "【APEX】大会本番！ぜってぇ勝つぞ👊【にじさんじ/緋八マナ】",
+    "videoId": "XgMvdhpLzgs",
+    "url": "https://www.youtube.com/watch?v=XgMvdhpLzgs",
+    "thumbnail": "https://i.ytimg.com/vi/XgMvdhpLzgs/hqdefault.jpg",
+    "scheduledAt": "2026-12-19T10:31:50Z",
+    "status": "past"
+  },
+  {
     "name": "佐伯イッテツ",
     "title": "あなたのような最強になれますか…？【にじさんじ／佐伯イッテツ】",
     "videoId": "imsGgAEC9M4",
