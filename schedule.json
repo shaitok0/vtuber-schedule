@@ -1,12 +1,21 @@
 [
   {
+    "name": "緋八マナ",
+    "title": "【APEX】大会最終日！あとは優勝や！！！【にじさんじ/緋八マナ】",
+    "videoId": "yp3WVlS_f9s",
+    "url": "https://www.youtube.com/watch?v=yp3WVlS_f9s",
+    "thumbnail": "https://i.ytimg.com/vi/yp3WVlS_f9s/hqdefault.jpg?v=6b2720a3",
+    "scheduledAt": "2026-12-20T05:30:00Z",
+    "status": "upcoming"
+  },
+  {
     "name": "佐伯イッテツ",
     "title": "朝も来るなら縦にもなる【にじさんじ／佐伯イッテツ】",
     "videoId": "KJYKpuYXkqU",
     "url": "https://www.youtube.com/watch?v=KJYKpuYXkqU",
-    "thumbnail": "https://i.ytimg.com/vi/KJYKpuYXkqU/hqdefault.jpg?v=6b271453",
+    "thumbnail": "https://i.ytimg.com/vi/KJYKpuYXkqU/hqdefault.jpg",
     "scheduledAt": "2026-12-19T23:44:52Z",
-    "status": "live"
+    "status": "past"
   },
   {
     "name": "緋八マナ",
@@ -14,8 +23,8 @@
     "videoId": "smp72NYFX4c",
     "url": "https://www.youtube.com/watch?v=smp72NYFX4c",
     "thumbnail": "https://i.ytimg.com/vi/smp72NYFX4c/hqdefault.jpg",
-    "scheduledAt": "2026-12-19T22:00:00Z",
-    "status": "upcoming"
+    "scheduledAt": "2026-12-19T22:01:45Z",
+    "status": "past"
   },
   {
     "name": "赤城ウェン",
@@ -32,8 +41,8 @@
     "videoId": "8AroK4ke5Q4",
     "url": "https://www.youtube.com/watch?v=8AroK4ke5Q4",
     "thumbnail": "https://i.ytimg.com/vi/8AroK4ke5Q4/hqdefault.jpg",
-    "scheduledAt": "2026-12-19T11:30:00Z",
-    "status": "upcoming"
+    "scheduledAt": "2026-12-19T11:30:33Z",
+    "status": "past"
   },
   {
     "name": "緋八マナ",
