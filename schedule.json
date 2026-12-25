@@ -1,5 +1,14 @@
 [
   {
+    "name": "宇佐美リト",
+    "title": "【雑談ラジオ】#にじ24ラジオ でリトとマナはべしゃりたい with 緋八マナ【宇佐美リト/にじさんじ】",
+    "videoId": "w--zCML1-8o",
+    "url": "https://www.youtube.com/watch?v=w--zCML1-8o",
+    "thumbnail": "https://i.ytimg.com/vi/w--zCML1-8o/hqdefault.jpg?v=6b2e143e",
+    "scheduledAt": "2026-12-26T17:30:00Z",
+    "status": "upcoming"
+  },
+  {
     "name": "緋八マナ",
     "title": "【クリパ】しようやお前ら集合な🎄🎅🏻【にじさんじ/緋八マナ】",
     "videoId": "IPewBMjGiK0",
@@ -16,6 +25,24 @@
     "thumbnail": "https://i.ytimg.com/vi/OjyFdRlNU60/hqdefault.jpg?v=6b2de207",
     "scheduledAt": "2026-12-25T11:00:00Z",
     "status": "upcoming"
+  },
+  {
+    "name": "赤城ウェン",
+    "title": "【歌ってみた】好きすぎて滅！ / 赤城ウェン、宇佐美リト、星導ショウ、叢雲カゲツ【バイト組 / にじさんじ】",
+    "videoId": "wsb4Ryc7Xn8",
+    "url": "https://www.youtube.com/watch?v=wsb4Ryc7Xn8",
+    "thumbnail": "https://i.ytimg.com/vi/wsb4Ryc7Xn8/hqdefault.jpg",
+    "scheduledAt": "2026-12-25T10:30:08Z",
+    "status": "past"
+  },
+  {
+    "name": "佐伯イッテツ",
+    "title": "【モンスターハンター ダブルクロス】聖夜に人知れず戦う漢　※ネタバレ注意【にじさんじ／佐伯イッテツ】",
+    "videoId": "ZHGE_l2rIR4",
+    "url": "https://www.youtube.com/watch?v=ZHGE_l2rIR4",
+    "thumbnail": "https://i.ytimg.com/vi/ZHGE_l2rIR4/hqdefault.jpg?v=6b2e303a",
+    "scheduledAt": "2026-12-25T09:29:22Z",
+    "status": "live"
   },
   {
     "name": "佐伯イッテツ",
