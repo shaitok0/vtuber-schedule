@@ -1,5 +1,14 @@
 [
   {
+    "name": "緋八マナ",
+    "title": "【朝活雑談】ラジオ明けガチ眠雑談「１時間限定」【にじさんじ/緋八マナ】",
+    "videoId": "IMA8QE3Sz9g",
+    "url": "https://www.youtube.com/watch?v=IMA8QE3Sz9g",
+    "thumbnail": "https://i.ytimg.com/vi/IMA8QE3Sz9g/hqdefault.jpg?v=6b2fcf42",
+    "scheduledAt": "2026-12-26T22:00:00Z",
+    "status": "upcoming"
+  },
+  {
     "name": "宇佐美リト",
     "title": "【雑談ラジオ】#にじ24ラジオ でリトとマナはべしゃりたい with 緋八マナ【宇佐美リト/にじさんじ】",
     "videoId": "w--zCML1-8o",
@@ -9,13 +18,22 @@
     "status": "upcoming"
   },
   {
+    "name": "赤城ウェン",
+    "title": "【恐応研式 恐怖診断】２００万通りから自分専用のホラゲーが決まる！【赤城ウェン/にじさんじ】",
+    "videoId": "2EWzp1EpGpw",
+    "url": "https://www.youtube.com/watch?v=2EWzp1EpGpw",
+    "thumbnail": "https://i.ytimg.com/vi/2EWzp1EpGpw/hqdefault.jpg",
+    "scheduledAt": "2026-12-26T12:25:30Z",
+    "status": "past"
+  },
+  {
     "name": "佐伯イッテツ",
     "title": "【DELTARUNE　#03】ここから先はマジで未知！【にじさんじ／佐伯イッテツ】",
     "videoId": "xSz4TxT4V_U",
     "url": "https://www.youtube.com/watch?v=xSz4TxT4V_U",
     "thumbnail": "https://i.ytimg.com/vi/xSz4TxT4V_U/hqdefault.jpg?v=6b2f9968",
-    "scheduledAt": "2026-12-26T11:00:00Z",
-    "status": "upcoming"
+    "scheduledAt": "2026-12-26T10:58:40Z",
+    "status": "past"
   },
   {
     "name": "緋八マナ",
