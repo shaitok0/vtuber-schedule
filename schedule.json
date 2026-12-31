@@ -1,21 +1,30 @@
 [
   {
+    "name": "赤城ウェン",
+    "title": "【2027年 初配信】1/1はどう告知る？ あけおめ配信！【赤城ウェン/にじさんじ】",
+    "videoId": "Y4XGZ0ujSYY",
+    "url": "https://www.youtube.com/watch?v=Y4XGZ0ujSYY",
+    "thumbnail": "https://i.ytimg.com/vi/Y4XGZ0ujSYY/hqdefault.jpg?v=6b36779e",
+    "scheduledAt": "2027-01-01T03:00:00Z",
+    "status": "upcoming"
+  },
+  {
     "name": "緋八マナ",
     "title": "【年末】今年もありがとう！皆への年賀状を書く！【にじさんじ/緋八マナ】",
     "videoId": "WsCzS-n8zu4",
     "url": "https://www.youtube.com/watch?v=WsCzS-n8zu4",
-    "thumbnail": "https://i.ytimg.com/vi/WsCzS-n8zu4/hqdefault.jpg?v=6b35fc3d",
-    "scheduledAt": "2026-12-31T11:00:00Z",
-    "status": "upcoming"
+    "thumbnail": "https://i.ytimg.com/vi/WsCzS-n8zu4/hqdefault.jpg",
+    "scheduledAt": "2026-12-31T11:04:04Z",
+    "status": "past"
   },
   {
     "name": "佐伯イッテツ",
     "title": "【振り返り】ｺﾝｺﾞﾄﾓﾖﾛｼｸ【にじさんじ／佐伯イッテツ】",
     "videoId": "TsazfdHHrCo",
     "url": "https://www.youtube.com/watch?v=TsazfdHHrCo",
-    "thumbnail": "https://i.ytimg.com/vi/TsazfdHHrCo/hqdefault.jpg?v=6b36083c",
-    "scheduledAt": "2026-12-31T08:29:32Z",
-    "status": "live"
+    "thumbnail": "https://i.ytimg.com/vi/TsazfdHHrCo/hqdefault.jpg",
+    "scheduledAt": "2026-12-31T08:30:00Z",
+    "status": "upcoming"
   },
   {
     "name": "赤城ウェン",
