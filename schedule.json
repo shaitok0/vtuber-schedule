@@ -1,5 +1,14 @@
 [
   {
+    "name": "緋八マナ",
+    "title": "【新年雑談】新年1発目の配信はやっぱり喋らなあかんやろ、と。【にじさんじ/緋八マナ】",
+    "videoId": "E63748RjJd8",
+    "url": "https://www.youtube.com/watch?v=E63748RjJd8",
+    "thumbnail": "https://i.ytimg.com/vi/E63748RjJd8/hqdefault.jpg?v=6b38eb13",
+    "scheduledAt": "2027-01-03T13:00:00Z",
+    "status": "upcoming"
+  },
+  {
     "name": "赤城ウェン",
     "title": "【#赤城ウェン新衣装 】１年半ぶりの新衣装お披露目！【にじさんじ / 赤城ウェン】",
     "videoId": "q8BwR3HRtnc",
@@ -7,6 +16,15 @@
     "thumbnail": "https://i.ytimg.com/vi/q8BwR3HRtnc/hqdefault.jpg?v=6b37024d",
     "scheduledAt": "2027-01-03T10:30:00Z",
     "status": "upcoming"
+  },
+  {
+    "name": "佐伯イッテツ",
+    "title": "【恐応研式 恐怖診断】恐怖が知りたい【にじさんじ／佐伯イッテツ】",
+    "videoId": "opcshuTqkJU",
+    "url": "https://www.youtube.com/watch?v=opcshuTqkJU",
+    "thumbnail": "https://i.ytimg.com/vi/opcshuTqkJU/hqdefault.jpg",
+    "scheduledAt": "2027-01-02T11:59:11Z",
+    "status": "past"
   },
   {
     "name": "赤城ウェン",
@@ -22,9 +40,9 @@
     "title": "【BIOHAZARD RE:2】ほぼ完全初見のバイオRE2を実況プレイ #1【宇佐美リト/にじさんじ】",
     "videoId": "jPeYmyIx3_g",
     "url": "https://www.youtube.com/watch?v=jPeYmyIx3_g",
-    "thumbnail": "https://i.ytimg.com/vi/jPeYmyIx3_g/hqdefault.jpg?v=6b38bcdf",
+    "thumbnail": "https://i.ytimg.com/vi/jPeYmyIx3_g/hqdefault.jpg",
     "scheduledAt": "2027-01-02T10:00:23Z",
-    "status": "live"
+    "status": "past"
   },
   {
     "name": "宇佐美リト",
